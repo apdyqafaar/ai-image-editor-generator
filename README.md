@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Image Editor, Upscaler & Generator
 
-## Getting Started
+This project is a web-based image editing tool that allows users to upload images, edit them, upscale resolution, and even generate new variations using AI. It provides a simple interface to preview changes in real-time and download the final result.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Upload and preview images instantly
+- Remove filters and restore natural colors
+- AI-powered **image generation**
+- **Upscale images** to higher quality and resolution
+- Clean and responsive UI
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## AI Model
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This app uses the **Replicate API** along with **Google's Nano-Bana model** for:
+- Image enhancement
+- Upscaling
+- Style transformation
+- Generative edits
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Nano-Bana provides high-quality output while keeping processing time and costs efficient.
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js / React** for UI
+- **TailwindCSS** for styling
+- **Replicate API** for AI model execution
+- **Google Nano-Bana model** for image enhancement & generation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## How It Works
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Select or drag-and-drop images into the editor
+2. Choose enhancement or generation operation
+3. Preview the output
+4. Download the final image
 
-## Deploy on Vercel
+## Setup
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# ai-image-editor-generaor
